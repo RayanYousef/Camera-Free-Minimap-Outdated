@@ -75,8 +75,7 @@ https://drive.google.com/file/d/1cMswtkUeIzoFR40DU381zZGATX-FvOhJ/view?usp=drive
 ## Your Feedback is Appreciated
 I'm eager to continue working on and enhancing this asset, and I would greatly appreciate your feedback.<br/>
 Feel free to reach out to me through:<br/>
-Email: RayanYoussef1993@gmail.com <br/>
-Discord: rayan_1431
+Email: RayanYoussef1993@gmail.com
 
 
 
