@@ -1,8 +1,8 @@
-# Camera Free Minimap (Unity Asset)
+# [OUTDATED] Camera Free Minimap (Unity Asset)
 
 > **⚠️ Outdated.** This project needs fixes and is not being updated right now.
 
-![alt text](https://github.com/RayanYousef/Camera-Free-Minimap/blob/main/Misc/Camera%20Free%20Minimap%20.png?raw=true)
+![alt text](https://github.com/RayanYousef/Camera-Free-Minimap-Outdated/blob/main/Misc/Camera%20Free%20Minimap%20.png?raw=true)
 <br/>
 ## Demo Video:
 https://www.youtube.com/watch?v=BTr-0mluRkU
